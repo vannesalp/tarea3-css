@@ -1,0 +1,44 @@
+img.mobile {
+  @include breakpoint(tablet) {
+    display: none;
+  }
+}
+
+
+ 
+
+  header.header-principal .container {
+    @include breakpoint(tablet) {
+     background-image: url("/img/Rectangle.jpg");
+     background-size: contain;
+     background-position: left top;
+     background-repeat: no-repeat;
+     min-height: 700px;
+     display: flex;
+    }
+
+    @include breakpoint(desktop) {
+      
+      background-image: url("/img/Rectangle.jpg"), linear-gradient($color-black, $color-black);
+      background-size: 540px 800px, 450px 799px;
+      background-position: 450px top, left top;
+      background-repeat: no-repeat;
+      min-height: 800px;
+      margin-left: 0;
+    }
+    
+  
+  
+
+  &__content {
+    @include breakpoint(tablet) {
+      width: 50%;
+    }
+    @include breakpoint(tablethorizontal) {
+      width: 40%;
+    }
+    @include breakpoint(desktop) {
+      max-width: 440px;
+    }
+  }
+}

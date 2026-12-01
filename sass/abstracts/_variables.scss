@@ -1,0 +1,67 @@
+$bp-tablet: 768px;
+$bp-tablet-horizontal: 1024px;
+$bp-desktop: 1200px;
+$bp-desktop-xl: 1440px;
+
+$color-beige:#D5966C;
+$color-black:#151515;
+$color-grey:#444444;
+$color-white: #ffffff;
+
+
+$primary-font: "Big Shoulders", sans-serif;
+$secondary-font: "Outfit", sans-serif;
+
+@mixin button1(){
+  display: inline-flex;
+align-items: center;
+justify-content: center;
+background: linear-gradient(90deg, $color-black 204px, $color-beige 56px);
+
+color: $color-white;
+text-decoration: none;
+width: 260px;
+height: 72px;
+margin-left: 0px;
+border: none;
+cursor: pointer;
+font-size: 20px;
+padding-left: 10px;
+letter-spacing: 3.1px;
+span{
+   margin-left: 70px;
+   font-size: 24px;
+   transform: scaleY(3);
+}
+
+&:hover{
+    background: linear-gradient(90deg, $color-beige 204px, $color-black 56px);
+}
+
+}
+
+@mixin button2(){
+display: inline-flex;
+align-items: center;
+justify-content: center;
+background: linear-gradient(90deg, $color-beige 0 56px, $color-black 56px 100%);
+
+color: $color-white;
+text-decoration: none;
+width: 260px;
+height: 72px;
+margin-left: 0px;
+border: none;
+cursor: pointer;
+font-size: 20px;
+padding-left: 0px;
+letter-spacing: 3.1px;
+span{
+    margin-right: 60px;
+    font-size: 24px;
+    transform: scaleY(3);
+}
+&:hover{
+    background: linear-gradient(90deg, $color-black 0 56px, $color-beige 56px 100%);   
+}
+}

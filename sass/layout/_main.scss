@@ -1,0 +1,277 @@
+main {
+
+h2{
+    margin-top: 21px;
+    font-size: 45px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 21px;
+}
+ p{
+    font-family: $secondary-font;
+    color: $color-grey;
+    font-weight: 400;
+    margin-bottom: 32px;
+    line-height: 1.6;
+}  
+}
+
+.hero__content .inspired , .inspired2{
+    margin-bottom: 20px;
+}
+
+
+.come {
+    padding-top: 45px;
+    height: 296px;
+  
+
+    background-color: $color-black;
+    color: $color-white;
+    
+h2{
+    margin-left: 24px;
+    margin-right: 24px;
+}
+
+    p{
+        margin-left: 24px;
+        margin-right: 24px;
+        color: $color-white;
+        line-height: 1.5;
+    }
+}
+
+.come__desktop-break {
+    display: none;
+}
+ 
+main.location .hero-uno{
+    height: 493px;
+    margin-top: 0px;
+    background-color: $color-black;
+    color: $color-white;
+    margin-left: 0px;
+    margin-right: 0px;
+    h2{
+        padding-top: 30px;
+        margin-left: 16px;
+        font-size: 40px;
+        
+    }
+
+    h3{
+        color: $color-beige;
+        padding-top: 20px;
+        margin-left: 16px;
+        margin-bottom: 20px;
+        font-size: 30px;
+    }
+    ul li{
+        list-style: none;
+        line-height: 0.5;
+        font-family: $secondary-font;
+        margin-left: 16px;
+        margin-bottom: 20px;
+    }
+    p{
+        color: $color-white;
+        margin-left: 16px;
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+
+}
+
+
+ @include breakpoint(tablet) {
+    .hero__content {
+        display: grid;
+        grid-template-columns: minmax(0, 0.56fr) minmax(0, 1fr);
+        grid-template-areas:
+            "copy your-day"
+            "gallery gallery";
+        column-gap: clamp(24px, 6vw, 75px);
+        row-gap: 68px;
+    }
+
+    .hero__content .your-day {
+        grid-area: your-day;
+        width: 100%;
+        height: 400px;
+        aspect-ratio: 400 / 398;
+        object-fit: cover;
+    }
+
+    .hero__copy {
+        margin-left: clamp(0px, 2vw, 20px);
+        grid-area: copy;
+        width: min(223px, 100%);
+        min-height: 299px;
+        align-self: start;
+    }
+
+    .hero__gallery {
+        grid-area: gallery;
+        display: grid;
+        grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        grid-template-areas:
+            "inspired inspired2"
+            "inspired come";
+        gap: clamp(8px, 1.5vw, 11px) clamp(12px, 2vw, 20px);
+    }
+
+    .hero__gallery .inspired {
+        grid-area: inspired;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 398 / 720;
+        margin-bottom: 0;
+        object-fit: cover;
+    }
+
+    .hero__gallery .inspired2 {
+        grid-area: inspired2;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 280 / 313;
+        margin-bottom: 0;
+        object-fit: cover;
+    }
+
+    .hero__gallery .come {
+        grid-area: come;
+        width: 100%;
+        min-height: 396px;
+    }
+ }
+
+@include breakpoint(tablet) {
+    main.location .hero-uno {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "title street"
+            "title address"
+            "title description";
+        column-gap: 40px;
+        padding: 48px 40px;
+
+        h2 {
+            grid-area: title;
+            margin: 88px 0 0;
+            padding: 0;
+            align-self: start;
+        }
+
+        h3 {
+            grid-area: street;
+            margin: 0;
+            padding: 0;
+        }
+
+        ul {
+            grid-area: address;
+            margin: 0;
+            padding: 0;
+
+            li {
+                margin: 0 0 12px;
+                line-height: 1.4;
+            }
+        }
+
+        p {
+            grid-area: description;
+            margin: 0;
+        }
+    }
+ }
+
+@include breakpoint(desktop) {
+    .hero__content {
+        grid-template-columns: minmax(0, 1fr) 635px;
+        grid-template-areas:
+            "copy your-day"
+            "gallery gallery";
+        column-gap: 48px;
+        row-gap: 32px;
+    }
+
+    .hero__content .your-day {
+        width: 735px;
+        height: 400px;
+    }
+
+    .hero__copy {
+        margin: 0px 0 5px 10px;
+        p{
+            font-size: 22px;
+            line-height: 1.2;
+        }
+    }
+
+    .hero__gallery {
+        
+        grid-template-columns: 635px 445px;
+        grid-template-rows: 313px 396px;
+        grid-template-areas:
+            "inspired inspired2"
+            "inspired come";
+        gap: 11px 72px;
+    }
+
+    .hero__gallery .inspired {
+        width: 635px;
+        height: 720px;
+    }
+
+    .hero__gallery .inspired2 {
+        width: 445px;
+        height: 313px;
+    }
+
+    .hero__gallery .come {
+        width: 445px;
+        height: 396px;
+       
+        h2,
+        p {
+
+            margin-left: 48px;
+            margin-right: 50px;
+            line-height: 1.2;
+        }
+        p{
+            line-height: 1.5;
+            font-size: 22px;
+
+        }
+    }
+
+    .come__desktop-break {
+        display: block;
+    }
+}
+
+
+@include breakpoint(desktop) {
+    main.location .hero-uno {
+        h2 {
+            margin: 88px 0 0 165px;
+        }
+
+        h3 {
+            margin-top: 20px;
+        }
+
+        ul {
+            margin-bottom: 5px;
+        }
+
+        p {
+            margin-top: -20px;
+        }
+    }
+}

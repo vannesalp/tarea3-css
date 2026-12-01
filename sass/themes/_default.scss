@@ -1,0 +1,13 @@
+html * {
+  font-family: $primary-font
+}
+
+body {
+  overflow-x: hidden;
+  font-size: 18px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
